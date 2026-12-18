@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# 증거 파일은 줄바꿈 변환 금지 — 체크아웃 때 CRLF로 바뀌면 SHA-256 무결성 검증이 깨진다
+data/** -text
+evidence/** -text

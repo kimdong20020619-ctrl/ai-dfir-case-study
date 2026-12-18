@@ -1,0 +1,322 @@
+msg_id,date,from,to,subject,has_link,link_domain,recipients
+<20261102081221.0022@gov-partner.test>,2026-11-02 08:12:21,kim@gov-partner.test,yoo.hana@hanbit-data.test,견적서 송부,0,,2
+<20261102081959.0056@hanbit-data.test>,2026-11-02 08:19:59,kwon.nari@hanbit-data.test,lee.jiwon@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,1
+<20261102082623.0027@koreait-solution.test>,2026-11-02 08:26:23,lee@koreait-solution.test,lim.dohyun@hanbit-data.test,교육 일정 안내,0,,3
+<20261102083229.0042@hanbit-data.test>,2026-11-02 08:32:29,yoon.jiho@hanbit-data.test,lim.dohyun@hanbit-data.test,주간 업무 보고,0,,1
+<20261102085836.0050@hanbit-data.test>,2026-11-02 08:58:36,cho.hyunwoo@hanbit-data.test,song.minho@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,1
+<20261102085839.0007@hanbit-data.test>,2026-11-02 08:58:39,oh.jaewon@hanbit-data.test,kim.minsu@hanbit-data.test,주간 업무 보고,0,,2
+<20261102090220.0010@hanbit-data.test>,2026-11-02 09:02:20,lee.jiwon@hanbit-data.test,lee.jiwon@hanbit-data.test,주간 업무 보고,1,portal.hanbit-data.test,4
+<20261102091804.0039@newsletter-sec.test>,2026-11-02 09:18:04,news@newsletter-sec.test,jung.hoon@hanbit-data.test,세미나 초대,1,newsletter-sec.test,20
+<20261102092305.0046@edu-center.test>,2026-11-02 09:23:05,manager@edu-center.test,lee.jiwon@hanbit-data.test,사업 협약 관련 문의,0,,1
+<20261102093402.0011@edu-center.test>,2026-11-02 09:34:02,lee@edu-center.test,seo.yejin@hanbit-data.test,견적서 송부,0,,2
+<20261102093410.0005@hanbit-data.test>,2026-11-02 09:34:10,seo.yejin@hanbit-data.test,kim.minsu@hanbit-data.test,결재 요청드립니다,1,portal.hanbit-data.test,2
+<20261102094728.0029@edu-center.test>,2026-11-02 09:47:28,lee@edu-center.test,yoo.hana@hanbit-data.test,견적서 송부,0,,2
+<20261102095841.0014@koreait-solution.test>,2026-11-02 09:58:41,lee@koreait-solution.test,shin.taeyang@hanbit-data.test,교육 일정 안내,0,,2
+<20261102100329.0028@hanbit-data.test>,2026-11-02 10:03:29,lim.dohyun@hanbit-data.test,hwang.jun@hanbit-data.test,검토 부탁드립니다,0,,5
+<20261102100350.0012@hanbit-data.test>,2026-11-02 10:03:50,ahn.subin@hanbit-data.test,cho.hyunwoo@hanbit-data.test,출장 결과 보고,0,,20
+<20261102103534.0057@hanbit-data.test>,2026-11-02 10:35:34,choi.yuna@hanbit-data.test,oh.jaewon@hanbit-data.test,자료 공유,1,portal.hanbit-data.test,3
+<20261102104346.0049@hanbit-data.test>,2026-11-02 10:43:46,kim.minsu@hanbit-data.test,oh.jaewon@hanbit-data.test,결재 요청드립니다,0,,1
+<20261102104944.0025@hanbit-data.test>,2026-11-02 10:49:44,hwang.jun@hanbit-data.test,lee.jiwon@hanbit-data.test,결재 요청드립니다,1,portal.hanbit-data.test,4
+<20261102105714.0058@data-weekly.test>,2026-11-02 10:57:14,news@data-weekly.test,jung.hoon@hanbit-data.test,이번 주 보안 소식,1,data-weekly.test,20
+<20261102110401.0001@hanbit-data.test>,2026-11-02 11:04:01,seo.yejin@hanbit-data.test,song.minho@hanbit-data.test,출장 결과 보고,0,,5
+<20261102110714.0031@hanbit-data.test>,2026-11-02 11:07:14,jung.hoon@hanbit-data.test,seo.yejin@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,20
+<20261102111429.0004@koreait-solution.test>,2026-11-02 11:14:29,park@koreait-solution.test,shin.taeyang@hanbit-data.test,회의 자료 송부,0,,3
+<20261102113054.0044@edu-center.test>,2026-11-02 11:30:54,park@edu-center.test,kang.seoyeon@hanbit-data.test,납품 일정 협의,0,,1
+<20261102115312.0052@koreait-solution.test>,2026-11-02 11:53:12,manager@koreait-solution.test,shin.taeyang@hanbit-data.test,납품 일정 협의,0,,2
+<20261102115349.0035@hanbit-data.test>,2026-11-02 11:53:49,seo.yejin@hanbit-data.test,jang.minji@hanbit-data.test,결재 요청드립니다,0,,4
+<20261102124747.0051@gov-partner.test>,2026-11-02 12:47:47,kim@gov-partner.test,jeon.woojin@hanbit-data.test,견적서 송부,0,,3
+<20261102125734.0017@hanbit-data.test>,2026-11-02 12:57:34,yoon.jiho@hanbit-data.test,kang.seoyeon@hanbit-data.test,검토 부탁드립니다,1,portal.hanbit-data.test,4
+<20261102130019.0047@hanbit-data.test>,2026-11-02 13:00:19,cho.hyunwoo@hanbit-data.test,oh.jaewon@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,2
+<20261102130954.0032@hanbit-data.test>,2026-11-02 13:09:54,han.sora@hanbit-data.test,kim.minsu@hanbit-data.test,회의 일정 안내,0,,5
+<20261102131022.0030@edu-center.test>,2026-11-02 13:10:22,sales@edu-center.test,song.minho@hanbit-data.test,사업 협약 관련 문의,0,,3
+<20261102140419.0053@gov-partner.test>,2026-11-02 14:04:19,kim@gov-partner.test,kim.minsu@hanbit-data.test,사업 협약 관련 문의,0,,2
+<20261102141702.0016@hanbit-data.test>,2026-11-02 14:17:02,lim.dohyun@hanbit-data.test,kim.minsu@hanbit-data.test,주간 업무 보고,0,,4
+<20261102142346.0013@hanbit-data.test>,2026-11-02 14:23:46,han.sora@hanbit-data.test,choi.yuna@hanbit-data.test,출장 결과 보고,0,,1
+<20261102142346.0036@hanbit-data.test>,2026-11-02 14:23:46,song.minho@hanbit-data.test,oh.jaewon@hanbit-data.test,결재 요청드립니다,0,,5
+<20261102142716.0045@newsletter-sec.test>,2026-11-02 14:27:16,news@newsletter-sec.test,shin.taeyang@hanbit-data.test,데이터 정책 동향,1,newsletter-sec.test,20
+<20261102143315.0048@koreait-solution.test>,2026-11-02 14:33:15,kim@koreait-solution.test,hwang.jun@hanbit-data.test,사업 협약 관련 문의,0,,3
+<20261102144004.0018@hanbit-data.test>,2026-11-02 14:40:04,lim.dohyun@hanbit-data.test,jeon.woojin@hanbit-data.test,회의 일정 안내,0,,3
+<20261102144004.0054@hanbit-data.test>,2026-11-02 14:40:04,lee.jiwon@hanbit-data.test,kim.minsu@hanbit-data.test,회의 일정 안내,1,portal.hanbit-data.test,3
+<20261102144131.0033@gov-partner.test>,2026-11-02 14:41:31,manager@gov-partner.test,jang.minji@hanbit-data.test,납품 일정 협의,0,,3
+<20261102144223.0015@edu-center.test>,2026-11-02 14:42:23,park@edu-center.test,cho.hyunwoo@hanbit-data.test,교육 일정 안내,0,,3
+<20261102145205.0038@hanbit-data.test>,2026-11-02 14:52:05,jeon.woojin@hanbit-data.test,cho.hyunwoo@hanbit-data.test,주간 업무 보고,1,portal.hanbit-data.test,5
+<20261102151339.0019@koreait-solution.test>,2026-11-02 15:13:39,lee@koreait-solution.test,jeon.woojin@hanbit-data.test,사업 협약 관련 문의,0,,1
+<20261102152057.0043@koreait-solution.test>,2026-11-02 15:20:57,park@koreait-solution.test,song.minho@hanbit-data.test,사업 협약 관련 문의,0,,3
+<20261102153509.0002@koreait-solution.test>,2026-11-02 15:35:09,park@koreait-solution.test,kwon.nari@hanbit-data.test,사업 협약 관련 문의,0,,2
+<20261102153517.0023@gov-partner.test>,2026-11-02 15:35:17,kim@gov-partner.test,song.minho@hanbit-data.test,사업 협약 관련 문의,0,,1
+<20261102153729.0009@hanbit-data.test>,2026-11-02 15:37:29,hwang.jun@hanbit-data.test,kim.minsu@hanbit-data.test,주간 업무 보고,1,portal.hanbit-data.test,1
+<20261102154809.0020@hanbit-data.test>,2026-11-02 15:48:09,park.sysadm@hanbit-data.test,lim.dohyun@hanbit-data.test,회의 일정 안내,0,,3
+<20261102154844.0003@gov-partner.test>,2026-11-02 15:48:44,sales@gov-partner.test,lee.jiwon@hanbit-data.test,납품 일정 협의,0,,1
+<20261102154915.0034@hanbit-data.test>,2026-11-02 15:49:15,seo.yejin@hanbit-data.test,park.sysadm@hanbit-data.test,결재 요청드립니다,0,,4
+<20261102160516.0021@edu-center.test>,2026-11-02 16:05:16,manager@edu-center.test,kwon.nari@hanbit-data.test,회의 자료 송부,0,,1
+<20261102161454.0024@hanbit-data.test>,2026-11-02 16:14:54,lee.jiwon@hanbit-data.test,jang.minji@hanbit-data.test,결재 요청드립니다,1,portal.hanbit-data.test,5
+<20261102164945.0008@gov-partner.test>,2026-11-02 16:49:45,sales@gov-partner.test,jung.hoon@hanbit-data.test,교육 일정 안내,0,,1
+<20261102165927.0041@hanbit-data.test>,2026-11-02 16:59:27,ahn.subin@hanbit-data.test,jeon.woojin@hanbit-data.test,출장 결과 보고,0,,3
+<20261102170249.0026@koreait-solution.test>,2026-11-02 17:02:49,kim@koreait-solution.test,oh.jaewon@hanbit-data.test,견적서 송부,0,,3
+<20261102173922.0040@hanbit-data.test>,2026-11-02 17:39:22,shin.taeyang@hanbit-data.test,yoon.jiho@hanbit-data.test,출장 결과 보고,0,,1
+<20261102181556.0006@hanbit-data.test>,2026-11-02 18:15:56,oh.jaewon@hanbit-data.test,park.sysadm@hanbit-data.test,예산 집행 협조 요청,0,,5
+<20261102191554.0037@edu-center.test>,2026-11-02 19:15:54,kim@edu-center.test,choi.yuna@hanbit-data.test,사업 협약 관련 문의,0,,3
+<20261102204442.0055@hanbit-data.test>,2026-11-02 20:44:42,jung.hoon@hanbit-data.test,han.sora@hanbit-data.test,출장 결과 보고,0,,3
+<20261103080119.0067@koreait-solution.test>,2026-11-03 08:01:19,lee@koreait-solution.test,cho.hyunwoo@hanbit-data.test,사업 협약 관련 문의,0,,1
+<20261103081806.0069@hanbit-data.test>,2026-11-03 08:18:06,ahn.subin@hanbit-data.test,kang.seoyeon@hanbit-data.test,결재 요청드립니다,0,,5
+<20261103084414.0088@hanbit-data.test>,2026-11-03 08:44:14,lee.jiwon@hanbit-data.test,yoon.jiho@hanbit-data.test,결재 요청드립니다,0,,4
+<20261103084857.0100@gov-partner.test>,2026-11-03 08:48:57,park@gov-partner.test,ahn.subin@hanbit-data.test,회의 자료 송부,0,,1
+<20261103085033.0115@gov-partner.test>,2026-11-03 08:50:33,park@gov-partner.test,lim.dohyun@hanbit-data.test,교육 일정 안내,0,,2
+<20261103085044.0092@gov-partner.test>,2026-11-03 08:50:44,park@gov-partner.test,yoon.jiho@hanbit-data.test,교육 일정 안내,0,,1
+<20261103085418.0120@hanbit-data.test>,2026-11-03 08:54:18,oh.jaewon@hanbit-data.test,lee.jiwon@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,3
+<20261103085456.0078@gov-partner.test>,2026-11-03 08:54:56,lee@gov-partner.test,lee.jiwon@hanbit-data.test,견적서 송부,0,,3
+<20261103090442.0098@hanbit-data.test>,2026-11-03 09:04:42,jang.minji@hanbit-data.test,cho.hyunwoo@hanbit-data.test,회의 일정 안내,1,portal.hanbit-data.test,5
+<20261103090735.0071@hanbit-data.test>,2026-11-03 09:07:35,jung.hoon@hanbit-data.test,lee.jiwon@hanbit-data.test,주간 업무 보고,0,,1
+<20261103092815.0104@hanbit-data.test>,2026-11-03 09:28:15,kim.minsu@hanbit-data.test,kim.minsu@hanbit-data.test,회의 일정 안내,0,,3
+<20261103093158.0108@hanbit-data.test>,2026-11-03 09:31:58,cho.hyunwoo@hanbit-data.test,jung.hoon@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,1
+<20261103093614.0075@data-weekly.test>,2026-11-03 09:36:14,news@data-weekly.test,seo.yejin@hanbit-data.test,세미나 초대,1,data-weekly.test,20
+<20261103094237.0105@hanbit-data.test>,2026-11-03 09:42:37,oh.jaewon@hanbit-data.test,yoon.jiho@hanbit-data.test,예산 집행 협조 요청,0,,4
+<20261103094313.0119@hanbit-data.test>,2026-11-03 09:43:13,cho.hyunwoo@hanbit-data.test,kang.seoyeon@hanbit-data.test,검토 부탁드립니다,0,,1
+<20261103094528.0113@hanbit-data.test>,2026-11-03 09:45:28,kwon.nari@hanbit-data.test,kim.minsu@hanbit-data.test,자료 공유,1,portal.hanbit-data.test,3
+<20261103095319.0082@hanbit-data.test>,2026-11-03 09:53:19,shin.taeyang@hanbit-data.test,jeon.woojin@hanbit-data.test,주간 업무 보고,0,,2
+<20261103095453.0116@hanbit-data.test>,2026-11-03 09:54:53,hwang.jun@hanbit-data.test,yoon.jiho@hanbit-data.test,예산 집행 협조 요청,0,,4
+<20261103100134.0103@data-weekly.test>,2026-11-03 10:01:34,news@data-weekly.test,kwon.nari@hanbit-data.test,데이터 정책 동향,1,data-weekly.test,20
+<20261103100434.0090@hanbit-data.test>,2026-11-03 10:04:34,jang.minji@hanbit-data.test,ahn.subin@hanbit-data.test,주간 업무 보고,0,,5
+<20261103101642.0101@newsletter-sec.test>,2026-11-03 10:16:42,news@newsletter-sec.test,cho.hyunwoo@hanbit-data.test,데이터 정책 동향,1,newsletter-sec.test,20
+<20261103101716.0094@koreait-solution.test>,2026-11-03 10:17:16,lee@koreait-solution.test,hwang.jun@hanbit-data.test,교육 일정 안내,0,,2
+<20261103113152.0059@newsletter-sec.test>,2026-11-03 11:31:52,news@newsletter-sec.test,yoon.jiho@hanbit-data.test,이번 주 보안 소식,1,newsletter-sec.test,20
+<20261103113436.0063@hanbit-data.test>,2026-11-03 11:34:36,kim.minsu@hanbit-data.test,jang.minji@hanbit-data.test,결재 요청드립니다,0,,4
+<20261103115805.0068@hanbit-data.test>,2026-11-03 11:58:05,hwang.jun@hanbit-data.test,hwang.jun@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,5
+<20261103121157.0083@newsletter-sec.test>,2026-11-03 12:11:57,news@newsletter-sec.test,hwang.jun@hanbit-data.test,세미나 초대,1,newsletter-sec.test,20
+<20261103124819.0081@hanbit-data.test>,2026-11-03 12:48:19,choi.yuna@hanbit-data.test,shin.taeyang@hanbit-data.test,회의 일정 안내,1,portal.hanbit-data.test,4
+<20261103124856.0089@data-weekly.test>,2026-11-03 12:48:56,news@data-weekly.test,cho.hyunwoo@hanbit-data.test,세미나 초대,1,data-weekly.test,20
+<20261103130535.0112@gov-partner.test>,2026-11-03 13:05:35,kim@gov-partner.test,choi.yuna@hanbit-data.test,사업 협약 관련 문의,0,,3
+<20261103134545.0122@hanbit-data.test>,2026-11-03 13:45:45,shin.taeyang@hanbit-data.test,seo.yejin@hanbit-data.test,자료 공유,1,portal.hanbit-data.test,1
+<20261103135511.0085@gov-partner.test>,2026-11-03 13:55:11,kim@gov-partner.test,shin.taeyang@hanbit-data.test,견적서 송부,0,,2
+<20261103140354.0064@hanbit-data.test>,2026-11-03 14:03:54,kang.seoyeon@hanbit-data.test,lim.dohyun@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,3
+<20261103141358.0066@hanbit-data.test>,2026-11-03 14:13:58,yoo.hana@hanbit-data.test,cho.hyunwoo@hanbit-data.test,출장 결과 보고,0,,20
+<20261103141814.0080@hanbit-data.test>,2026-11-03 14:18:14,jang.minji@hanbit-data.test,han.sora@hanbit-data.test,회의 일정 안내,0,,3
+<20261103141905.0087@hanbit-data.test>,2026-11-03 14:19:05,yoon.jiho@hanbit-data.test,yoo.hana@hanbit-data.test,주간 업무 보고,0,,4
+<20261103143400.0077@hanbit-data.test>,2026-11-03 14:34:00,yoon.jiho@hanbit-data.test,choi.yuna@hanbit-data.test,주간 업무 보고,1,portal.hanbit-data.test,3
+<20261103144158.0096@hanbit-data.test>,2026-11-03 14:41:58,kwon.nari@hanbit-data.test,cho.hyunwoo@hanbit-data.test,결재 요청드립니다,0,,5
+<20261103144255.0102@hanbit-data.test>,2026-11-03 14:42:55,kang.seoyeon@hanbit-data.test,choi.yuna@hanbit-data.test,주간 업무 보고,0,,4
+<20261103145031.0099@newsletter-sec.test>,2026-11-03 14:50:31,news@newsletter-sec.test,jang.minji@hanbit-data.test,이번 주 보안 소식,1,newsletter-sec.test,20
+<20261103145432.0111@hanbit-data.test>,2026-11-03 14:54:32,lim.dohyun@hanbit-data.test,jang.minji@hanbit-data.test,예산 집행 협조 요청,0,,2
+<20261103150021.0073@newsletter-sec.test>,2026-11-03 15:00:21,news@newsletter-sec.test,park.sysadm@hanbit-data.test,이번 주 보안 소식,1,newsletter-sec.test,20
+<20261103150828.0095@hanbit-data.test>,2026-11-03 15:08:28,lee.jiwon@hanbit-data.test,yoon.jiho@hanbit-data.test,회의 일정 안내,0,,1
+<20261103151442.0106@koreait-solution.test>,2026-11-03 15:14:42,manager@koreait-solution.test,kim.minsu@hanbit-data.test,교육 일정 안내,0,,1
+<20261103151505.0065@gov-partner.test>,2026-11-03 15:15:05,lee@gov-partner.test,choi.yuna@hanbit-data.test,사업 협약 관련 문의,0,,3
+<20261103151934.0117@edu-center.test>,2026-11-03 15:19:34,manager@edu-center.test,oh.jaewon@hanbit-data.test,교육 일정 안내,0,,3
+<20261103152003.0074@hanbit-data.test>,2026-11-03 15:20:03,jeon.woojin@hanbit-data.test,cho.hyunwoo@hanbit-data.test,예산 집행 협조 요청,0,,3
+<20261103152423.0121@hanbit-data.test>,2026-11-03 15:24:23,cho.hyunwoo@hanbit-data.test,choi.yuna@hanbit-data.test,자료 공유,0,,1
+<20261103152759.0079@hanbit-data.test>,2026-11-03 15:27:59,kwon.nari@hanbit-data.test,jung.hoon@hanbit-data.test,예산 집행 협조 요청,0,,4
+<20261103153558.0086@hanbit-data.test>,2026-11-03 15:35:58,lim.dohyun@hanbit-data.test,kang.seoyeon@hanbit-data.test,주간 업무 보고,0,,5
+<20261103154330.0070@gov-partner.test>,2026-11-03 15:43:30,sales@gov-partner.test,han.sora@hanbit-data.test,회의 자료 송부,0,,2
+<20261103154450.0114@hanbit-data.test>,2026-11-03 15:44:50,lim.dohyun@hanbit-data.test,yoon.jiho@hanbit-data.test,검토 부탁드립니다,0,,1
+<20261103154902.0118@hanbit-data.test>,2026-11-03 15:49:02,yoon.jiho@hanbit-data.test,jang.minji@hanbit-data.test,회의 일정 안내,0,,1
+<20261103155256.0097@edu-center.test>,2026-11-03 15:52:56,manager@edu-center.test,ahn.subin@hanbit-data.test,사업 협약 관련 문의,0,,1
+<20261103160013.0110@hanbit-data.test>,2026-11-03 16:00:13,lim.dohyun@hanbit-data.test,lim.dohyun@hanbit-data.test,검토 부탁드립니다,0,,20
+<20261103160138.0109@gov-partner.test>,2026-11-03 16:01:38,manager@gov-partner.test,jung.hoon@hanbit-data.test,견적서 송부,0,,3
+<20261103160745.0084@hanbit-data.test>,2026-11-03 16:07:45,jang.minji@hanbit-data.test,cho.hyunwoo@hanbit-data.test,검토 부탁드립니다,0,,5
+<20261103161629.0062@hanbit-data.test>,2026-11-03 16:16:29,lim.dohyun@hanbit-data.test,choi.yuna@hanbit-data.test,결재 요청드립니다,1,portal.hanbit-data.test,4
+<20261103162115.0061@hanbit-data.test>,2026-11-03 16:21:15,choi.yuna@hanbit-data.test,hwang.jun@hanbit-data.test,자료 공유,0,,4
+<20261103162412.0091@edu-center.test>,2026-11-03 16:24:12,lee@edu-center.test,han.sora@hanbit-data.test,교육 일정 안내,0,,3
+<20261103164455.0093@hanbit-data.test>,2026-11-03 16:44:55,kang.seoyeon@hanbit-data.test,jang.minji@hanbit-data.test,검토 부탁드립니다,0,,2
+<20261103170632.0107@koreait-solution.test>,2026-11-03 17:06:32,sales@koreait-solution.test,lee.jiwon@hanbit-data.test,견적서 송부,0,,1
+<20261103170720.0076@data-weekly.test>,2026-11-03 17:07:20,news@data-weekly.test,oh.jaewon@hanbit-data.test,세미나 초대,1,data-weekly.test,20
+<20261103183614.0072@hanbit-data.test>,2026-11-03 18:36:14,kwon.nari@hanbit-data.test,song.minho@hanbit-data.test,출장 결과 보고,0,,2
+<20261103191152.0123@hanbit-data.test>,2026-11-03 19:11:52,jeon.woojin@hanbit-data.test,han.sora@hanbit-data.test,결재 요청드립니다,0,,1
+<20261103194928.0060@gov-partner.test>,2026-11-03 19:49:28,sales@gov-partner.test,lim.dohyun@hanbit-data.test,견적서 송부,0,,1
+<20261104080000.0124@newsletter-sec.test>,2026-11-04 08:00:00,news@newsletter-sec.test,lee.jiwon@hanbit-data.test,이번 주 보안 소식,1,newsletter-sec.test,20
+<20261104080000.0127@hanbit-data.test>,2026-11-04 08:00:00,kim.minsu@hanbit-data.test,kang.seoyeon@hanbit-data.test,결재 요청드립니다,0,,3
+<20261104080000.0134@hanbit-data.test>,2026-11-04 08:00:00,song.minho@hanbit-data.test,park.sysadm@hanbit-data.test,출장 결과 보고,0,,4
+<20261104082825.0161@hanbit-data.test>,2026-11-04 08:28:25,lim.dohyun@hanbit-data.test,song.minho@hanbit-data.test,주간 업무 보고,1,portal.hanbit-data.test,4
+<20261104090019.0173@data-weekly.test>,2026-11-04 09:00:19,news@data-weekly.test,hwang.jun@hanbit-data.test,이번 주 보안 소식,1,data-weekly.test,20
+<20261104090034.0136@hanbit-data.test>,2026-11-04 09:00:34,ahn.subin@hanbit-data.test,hwang.jun@hanbit-data.test,주간 업무 보고,1,portal.hanbit-data.test,5
+<20261104090433.0142@hanbit-data.test>,2026-11-04 09:04:33,kang.seoyeon@hanbit-data.test,shin.taeyang@hanbit-data.test,회의 일정 안내,0,,3
+<20261104090551.0132@hanbit-data.test>,2026-11-04 09:05:51,ahn.subin@hanbit-data.test,oh.jaewon@hanbit-data.test,주간 업무 보고,1,portal.hanbit-data.test,2
+<20261104091213.0138@newsletter-sec.test>,2026-11-04 09:12:13,news@newsletter-sec.test,kim.minsu@hanbit-data.test,세미나 초대,1,newsletter-sec.test,20
+<20261104092915.0143@gov-partner.test>,2026-11-04 09:29:15,manager@gov-partner.test,seo.yejin@hanbit-data.test,회의 자료 송부,0,,2
+<20261104093207.0148@edu-center.test>,2026-11-04 09:32:07,sales@edu-center.test,kwon.nari@hanbit-data.test,사업 협약 관련 문의,0,,1
+<20261104093354.0158@hanbit-data.test>,2026-11-04 09:33:54,jang.minji@hanbit-data.test,yoo.hana@hanbit-data.test,출장 결과 보고,0,,1
+<20261104094803.0165@data-weekly.test>,2026-11-04 09:48:03,news@data-weekly.test,kwon.nari@hanbit-data.test,이번 주 보안 소식,1,data-weekly.test,20
+<20261104095723.0145@hanbit-data.test>,2026-11-04 09:57:23,jeon.woojin@hanbit-data.test,park.sysadm@hanbit-data.test,회의 일정 안내,0,,1
+<20261104095743.0177@hanbit-data.test>,2026-11-04 09:57:43,shin.taeyang@hanbit-data.test,yoo.hana@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,5
+<20261104095938.0150@hanbit-data.test>,2026-11-04 09:59:38,han.sora@hanbit-data.test,song.minho@hanbit-data.test,자료 공유,0,,4
+<20261104100223.0146@hanbit-data.test>,2026-11-04 10:02:23,han.sora@hanbit-data.test,yoon.jiho@hanbit-data.test,결재 요청드립니다,1,portal.hanbit-data.test,1
+<20261104101403.0130@newsletter-sec.test>,2026-11-04 10:14:03,news@newsletter-sec.test,jeon.woojin@hanbit-data.test,데이터 정책 동향,1,newsletter-sec.test,20
+<20261104105605.0159@gov-partner.test>,2026-11-04 10:56:05,sales@gov-partner.test,yoo.hana@hanbit-data.test,견적서 송부,0,,3
+<20261104110233.0170@hanbit-data.test>,2026-11-04 11:02:33,kwon.nari@hanbit-data.test,lim.dohyun@hanbit-data.test,예산 집행 협조 요청,0,,3
+<20261104110814.0144@edu-center.test>,2026-11-04 11:08:14,park@edu-center.test,lim.dohyun@hanbit-data.test,납품 일정 협의,0,,3
+<20261104113605.0140@hanbit-data.test>,2026-11-04 11:36:05,han.sora@hanbit-data.test,kwon.nari@hanbit-data.test,자료 공유,0,,5
+<20261104114759.0172@edu-center.test>,2026-11-04 11:47:59,manager@edu-center.test,yoo.hana@hanbit-data.test,견적서 송부,0,,2
+<20261104120745.0139@hanbit-data.test>,2026-11-04 12:07:45,jung.hoon@hanbit-data.test,yoo.hana@hanbit-data.test,자료 공유,1,portal.hanbit-data.test,2
+<20261104123847.0129@hanbit-data.test>,2026-11-04 12:38:47,jang.minji@hanbit-data.test,ahn.subin@hanbit-data.test,자료 공유,0,,3
+<20261104131455.0141@hanbit-data.test>,2026-11-04 13:14:55,shin.taeyang@hanbit-data.test,kang.seoyeon@hanbit-data.test,회의 일정 안내,1,portal.hanbit-data.test,4
+<20261104134731.0133@hanbit-data.test>,2026-11-04 13:47:31,shin.taeyang@hanbit-data.test,park.sysadm@hanbit-data.test,회의 일정 안내,0,,4
+<20261104134734.0135@hanbit-data.test>,2026-11-04 13:47:34,jeon.woojin@hanbit-data.test,park.sysadm@hanbit-data.test,주간 업무 보고,0,,4
+<20261104135743.0164@hanbit-data.test>,2026-11-04 13:57:43,kang.seoyeon@hanbit-data.test,song.minho@hanbit-data.test,결재 요청드립니다,0,,4
+<20261104141337.0156@hanbit-data.test>,2026-11-04 14:13:37,lee.jiwon@hanbit-data.test,oh.jaewon@hanbit-data.test,출장 결과 보고,0,,1
+<20261104143858.0176@hanbit-data.test>,2026-11-04 14:38:58,ahn.subin@hanbit-data.test,jung.hoon@hanbit-data.test,결재 요청드립니다,0,,3
+<20261104150328.0169@hanbit-data.test>,2026-11-04 15:03:28,song.minho@hanbit-data.test,lee.jiwon@hanbit-data.test,출장 결과 보고,0,,5
+<20261104150501.0151@data-weekly.test>,2026-11-04 15:05:01,news@data-weekly.test,kwon.nari@hanbit-data.test,데이터 정책 동향,1,data-weekly.test,20
+<20261104152035.0171@hanbit-data.test>,2026-11-04 15:20:35,lee.jiwon@hanbit-data.test,park.sysadm@hanbit-data.test,출장 결과 보고,0,,5
+<20261104152052.0157@hanbit-data.test>,2026-11-04 15:20:52,han.sora@hanbit-data.test,kim.minsu@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,5
+<20261104152454.0131@hanbit-data.test>,2026-11-04 15:24:54,oh.jaewon@hanbit-data.test,jang.minji@hanbit-data.test,검토 부탁드립니다,0,,2
+<20261104153028.0180@hanbit-data.test>,2026-11-04 15:30:28,kwon.nari@hanbit-data.test,cho.hyunwoo@hanbit-data.test,자료 공유,0,,1
+<20261104153805.0153@hanbit-data.test>,2026-11-04 15:38:05,shin.taeyang@hanbit-data.test,han.sora@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,2
+<20261104154102.0152@koreait-solution.test>,2026-11-04 15:41:02,sales@koreait-solution.test,jeon.woojin@hanbit-data.test,교육 일정 안내,0,,3
+<20261104154533.0128@hanbit-data.test>,2026-11-04 15:45:33,song.minho@hanbit-data.test,seo.yejin@hanbit-data.test,회의 일정 안내,0,,5
+<20261104154936.0167@hanbit-data.test>,2026-11-04 15:49:36,song.minho@hanbit-data.test,lee.jiwon@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,2
+<20261104155025.0168@data-weekly.test>,2026-11-04 15:50:25,news@data-weekly.test,lim.dohyun@hanbit-data.test,데이터 정책 동향,1,data-weekly.test,20
+<20261104160541.0147@hanbit-data.test>,2026-11-04 16:05:41,lim.dohyun@hanbit-data.test,kang.seoyeon@hanbit-data.test,출장 결과 보고,0,,3
+<20261104161909.0179@hanbit-data.test>,2026-11-04 16:19:09,choi.yuna@hanbit-data.test,kim.minsu@hanbit-data.test,자료 공유,0,,1
+<20261104164316.0166@gov-partner.test>,2026-11-04 16:43:16,park@gov-partner.test,jung.hoon@hanbit-data.test,회의 자료 송부,0,,3
+<20261104164937.0149@hanbit-data.test>,2026-11-04 16:49:37,kim.minsu@hanbit-data.test,jang.minji@hanbit-data.test,결재 요청드립니다,0,,4
+<20261104165111.0126@koreait-solution.test>,2026-11-04 16:51:11,lee@koreait-solution.test,park.sysadm@hanbit-data.test,견적서 송부,0,,1
+<20261104165143.0178@hanbit-data.test>,2026-11-04 16:51:43,ahn.subin@hanbit-data.test,han.sora@hanbit-data.test,주간 업무 보고,0,,5
+<20261104170236.0137@hanbit-data.test>,2026-11-04 17:02:36,lim.dohyun@hanbit-data.test,park.sysadm@hanbit-data.test,예산 집행 협조 요청,0,,5
+<20261104171247.0175@hanbit-data.test>,2026-11-04 17:12:47,jung.hoon@hanbit-data.test,jeon.woojin@hanbit-data.test,회의 일정 안내,0,,4
+<20261104171312.0154@newsletter-sec.test>,2026-11-04 17:13:12,news@newsletter-sec.test,park.sysadm@hanbit-data.test,세미나 초대,1,newsletter-sec.test,20
+<20261104173544.0155@newsletter-sec.test>,2026-11-04 17:35:44,news@newsletter-sec.test,park.sysadm@hanbit-data.test,이번 주 보안 소식,1,newsletter-sec.test,20
+<20261104175613.0125@edu-center.test>,2026-11-04 17:56:13,kim@edu-center.test,yoo.hana@hanbit-data.test,회의 자료 송부,0,,1
+<20261104190401.0162@hanbit-data.test>,2026-11-04 19:04:01,oh.jaewon@hanbit-data.test,kang.seoyeon@hanbit-data.test,출장 결과 보고,0,,20
+<20261104193719.0174@hanbit-data.test>,2026-11-04 19:37:19,kang.seoyeon@hanbit-data.test,choi.yuna@hanbit-data.test,자료 공유,0,,1
+<20261104195020.0160@hanbit-data.test>,2026-11-04 19:50:20,han.sora@hanbit-data.test,song.minho@hanbit-data.test,출장 결과 보고,0,,3
+<20261104213718.0163@koreait-solution.test>,2026-11-04 21:37:18,lee@koreait-solution.test,ahn.subin@hanbit-data.test,사업 협약 관련 문의,0,,1
+<20261105080000.0184@hanbit-data.test>,2026-11-05 08:00:00,park.sysadm@hanbit-data.test,seo.yejin@hanbit-data.test,예산 집행 협조 요청,0,,2
+<20261105080213.0226@hanbit-data.test>,2026-11-05 08:02:13,jung.hoon@hanbit-data.test,kang.seoyeon@hanbit-data.test,결재 요청드립니다,0,,1
+<20261105080718.0219@hanbit-data.test>,2026-11-05 08:07:18,kang.seoyeon@hanbit-data.test,park.sysadm@hanbit-data.test,주간 업무 보고,0,,5
+<20261105083152.0209@hanbit-data.test>,2026-11-05 08:31:52,yoo.hana@hanbit-data.test,song.minho@hanbit-data.test,결재 요청드립니다,1,portal.hanbit-data.test,3
+<20261105091421.0181@hanbit-data.test>,2026-11-05 09:14:21,yoo.hana@hanbit-data.test,song.minho@hanbit-data.test,주간 업무 보고,1,portal.hanbit-data.test,1
+<20261105091616.0189@edu-center.test>,2026-11-05 09:16:16,park@edu-center.test,jeon.woojin@hanbit-data.test,회의 자료 송부,0,,1
+<20261105092638.0183@edu-center.test>,2026-11-05 09:26:38,manager@edu-center.test,han.sora@hanbit-data.test,교육 일정 안내,0,,3
+<20261105093349.0206@hanbit-data.test>,2026-11-05 09:33:49,yoo.hana@hanbit-data.test,kim.minsu@hanbit-data.test,회의 일정 안내,1,portal.hanbit-data.test,2
+<20261105093713.0217@koreait-solution.test>,2026-11-05 09:37:13,lee@koreait-solution.test,jang.minji@hanbit-data.test,납품 일정 협의,0,,1
+<20261105094109.0208@hanbit-data.test>,2026-11-05 09:41:09,hwang.jun@hanbit-data.test,song.minho@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,4
+<20261105095117.0188@gov-partner.test>,2026-11-05 09:51:17,park@gov-partner.test,cho.hyunwoo@hanbit-data.test,사업 협약 관련 문의,0,,1
+<20261105100114.0190@hanbit-data.test>,2026-11-05 10:01:14,kang.seoyeon@hanbit-data.test,kwon.nari@hanbit-data.test,검토 부탁드립니다,1,portal.hanbit-data.test,3
+<20261105100815.0239@hanbit-data.test>,2026-11-05 10:08:15,jang.minji@hanbit-data.test,jang.minji@hanbit-data.test,출장 결과 보고,0,,2
+<20261105101954.0204@data-weekly.test>,2026-11-05 10:19:54,news@data-weekly.test,cho.hyunwoo@hanbit-data.test,세미나 초대,1,data-weekly.test,20
+<20261105102322.0186@hanbit-data.test>,2026-11-05 10:23:22,seo.yejin@hanbit-data.test,park.sysadm@hanbit-data.test,자료 공유,0,,1
+<20261105102514.0191@hanbit-data.test>,2026-11-05 10:25:14,jung.hoon@hanbit-data.test,shin.taeyang@hanbit-data.test,주간 업무 보고,0,,5
+<20261105103128.0240@gov-partner.test>,2026-11-05 10:31:28,sales@gov-partner.test,choi.yuna@hanbit-data.test,납품 일정 협의,0,,2
+<20261105103346.0197@hanbit-data.test>,2026-11-05 10:33:46,ahn.subin@hanbit-data.test,lim.dohyun@hanbit-data.test,검토 부탁드립니다,0,,5
+<20261105103522.0192@gov-partner.test>,2026-11-05 10:35:22,sales@gov-partner.test,han.sora@hanbit-data.test,교육 일정 안내,0,,1
+<20261105103727.0202@hanbit-data.test>,2026-11-05 10:37:27,jang.minji@hanbit-data.test,yoo.hana@hanbit-data.test,회의 일정 안내,0,,2
+<20261105103903.0234@hanbit-data.test>,2026-11-05 10:39:03,oh.jaewon@hanbit-data.test,han.sora@hanbit-data.test,예산 집행 협조 요청,0,,3
+<20261105103948.0199@hanbit-data.test>,2026-11-05 10:39:48,yoo.hana@hanbit-data.test,jeon.woojin@hanbit-data.test,주간 업무 보고,1,portal.hanbit-data.test,1
+<20261105104542.0196@gov-partner.test>,2026-11-05 10:45:42,kim@gov-partner.test,oh.jaewon@hanbit-data.test,사업 협약 관련 문의,0,,2
+<20261105104907.0235@edu-center.test>,2026-11-05 10:49:07,kim@edu-center.test,lee.jiwon@hanbit-data.test,견적서 송부,0,,3
+<20261105105025.0218@data-weekly.test>,2026-11-05 10:50:25,news@data-weekly.test,seo.yejin@hanbit-data.test,이번 주 보안 소식,1,data-weekly.test,20
+<20261105105313.0198@data-weekly.test>,2026-11-05 10:53:13,news@data-weekly.test,song.minho@hanbit-data.test,이번 주 보안 소식,1,data-weekly.test,20
+<20261105105639.0220@koreait-solution.test>,2026-11-05 10:56:39,kim@koreait-solution.test,kwon.nari@hanbit-data.test,회의 자료 송부,0,,1
+<20261105111426.0236@hanbit-data.test>,2026-11-05 11:14:26,choi.yuna@hanbit-data.test,park.sysadm@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,1
+<20261105112003.0224@newsletter-sec.test>,2026-11-05 11:20:03,news@newsletter-sec.test,kang.seoyeon@hanbit-data.test,데이터 정책 동향,1,newsletter-sec.test,20
+<20261105112617.0194@hanbit-data.test>,2026-11-05 11:26:17,jung.hoon@hanbit-data.test,jung.hoon@hanbit-data.test,예산 집행 협조 요청,0,,4
+<20261105113602.0227@koreait-solution.test>,2026-11-05 11:36:02,manager@koreait-solution.test,kang.seoyeon@hanbit-data.test,사업 협약 관련 문의,0,,2
+<20261105114539.0231@hanbit-data.test>,2026-11-05 11:45:39,jung.hoon@hanbit-data.test,jeon.woojin@hanbit-data.test,출장 결과 보고,0,,3
+<20261105120523.0200@hanbit-data.test>,2026-11-05 12:05:23,cho.hyunwoo@hanbit-data.test,han.sora@hanbit-data.test,결재 요청드립니다,0,,5
+<20261105121549.0212@hanbit-data.test>,2026-11-05 12:15:49,kang.seoyeon@hanbit-data.test,ahn.subin@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,3
+<20261105123117.0221@gov-partner.test>,2026-11-05 12:31:17,park@gov-partner.test,lim.dohyun@hanbit-data.test,견적서 송부,0,,2
+<20261105124924.0207@gov-partner.test>,2026-11-05 12:49:24,sales@gov-partner.test,han.sora@hanbit-data.test,납품 일정 협의,0,,1
+<20261105131658.0222@gov-partner.test>,2026-11-05 13:16:58,lee@gov-partner.test,lim.dohyun@hanbit-data.test,회의 자료 송부,0,,1
+<20261105131828.0211@data-weekly.test>,2026-11-05 13:18:28,news@data-weekly.test,ahn.subin@hanbit-data.test,세미나 초대,1,data-weekly.test,20
+<20261105135134.0187@edu-center.test>,2026-11-05 13:51:34,lee@edu-center.test,song.minho@hanbit-data.test,교육 일정 안내,0,,2
+<20261105135923.0210@hanbit-data.test>,2026-11-05 13:59:23,jung.hoon@hanbit-data.test,seo.yejin@hanbit-data.test,예산 집행 협조 요청,0,,2
+<20261105140020.0205@gov-partner.test>,2026-11-05 14:00:20,sales@gov-partner.test,jang.minji@hanbit-data.test,회의 자료 송부,0,,2
+<20261105140446.0238@hanbit-data.test>,2026-11-05 14:04:46,kim.minsu@hanbit-data.test,jang.minji@hanbit-data.test,결재 요청드립니다,0,,2
+<20261105142051.0233@hanbit-data.test>,2026-11-05 14:20:51,kim.minsu@hanbit-data.test,ahn.subin@hanbit-data.test,주간 업무 보고,0,,5
+<20261105142848.0214@hanbit-data.test>,2026-11-05 14:28:48,jung.hoon@hanbit-data.test,oh.jaewon@hanbit-data.test,주간 업무 보고,0,,4
+<20261105143455.0195@newsletter-sec.test>,2026-11-05 14:34:55,news@newsletter-sec.test,lee.jiwon@hanbit-data.test,이번 주 보안 소식,1,newsletter-sec.test,20
+<20261105143714.0213@edu-center.test>,2026-11-05 14:37:14,manager@edu-center.test,ahn.subin@hanbit-data.test,회의 자료 송부,0,,1
+<20261105144132.0201@hanbit-data.test>,2026-11-05 14:41:32,park.sysadm@hanbit-data.test,yoo.hana@hanbit-data.test,자료 공유,1,portal.hanbit-data.test,5
+<20261105151101.0237@hanbit-data.test>,2026-11-05 15:11:01,lee.jiwon@hanbit-data.test,yoon.jiho@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,2
+<20261105152325.0229@koreait-solution.test>,2026-11-05 15:23:25,manager@koreait-solution.test,oh.jaewon@hanbit-data.test,교육 일정 안내,0,,2
+<20261105154442.0185@koreait-solution.test>,2026-11-05 15:44:42,sales@koreait-solution.test,song.minho@hanbit-data.test,견적서 송부,0,,2
+<20261105154701.0232@edu-center.test>,2026-11-05 15:47:01,lee@edu-center.test,kim.minsu@hanbit-data.test,견적서 송부,0,,3
+<20261105154757.0230@edu-center.test>,2026-11-05 15:47:57,manager@edu-center.test,kwon.nari@hanbit-data.test,사업 협약 관련 문의,0,,2
+<20261105155638.0193@hanbit-data.test>,2026-11-05 15:56:38,kang.seoyeon@hanbit-data.test,shin.taeyang@hanbit-data.test,검토 부탁드립니다,1,portal.hanbit-data.test,5
+<20261105155817.0215@edu-center.test>,2026-11-05 15:58:17,sales@edu-center.test,oh.jaewon@hanbit-data.test,교육 일정 안내,0,,1
+<20261105161034.0225@hanbit-data.test>,2026-11-05 16:10:34,yoon.jiho@hanbit-data.test,jung.hoon@hanbit-data.test,자료 공유,0,,1
+<20261105162206.0203@gov-partner.test>,2026-11-05 16:22:06,park@gov-partner.test,shin.taeyang@hanbit-data.test,교육 일정 안내,0,,1
+<20261105165300.0216@gov-partner.test>,2026-11-05 16:53:00,kim@gov-partner.test,cho.hyunwoo@hanbit-data.test,견적서 송부,0,,1
+<20261105173827.0228@hanbit-data.test>,2026-11-05 17:38:27,choi.yuna@hanbit-data.test,hwang.jun@hanbit-data.test,출장 결과 보고,0,,5
+<20261105180718.0182@koreait-solution.test>,2026-11-05 18:07:18,kim@koreait-solution.test,kang.seoyeon@hanbit-data.test,견적서 송부,0,,1
+<20261105204012.0223@hanbit-data.test>,2026-11-05 20:40:12,choi.yuna@hanbit-data.test,hwang.jun@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,4
+<20261106080000.0287@hanbit-data.test>,2026-11-06 08:00:00,kim.minsu@hanbit-data.test,kwon.nari@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,5
+<20261106080443.0292@gov-partner.test>,2026-11-06 08:04:43,sales@gov-partner.test,oh.jaewon@hanbit-data.test,사업 협약 관련 문의,0,,1
+<20261106081107.0283@gov-partner.test>,2026-11-06 08:11:07,kim@gov-partner.test,shin.taeyang@hanbit-data.test,견적서 송부,0,,1
+<20261106083249.0259@hanbit-data.test>,2026-11-06 08:32:49,yoo.hana@hanbit-data.test,kang.seoyeon@hanbit-data.test,출장 결과 보고,0,,3
+<20261106084112.0273@hanbit-data.test>,2026-11-06 08:41:12,han.sora@hanbit-data.test,kwon.nari@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,5
+<20261106084819.0251@koreait-solution.test>,2026-11-06 08:48:19,manager@koreait-solution.test,han.sora@hanbit-data.test,회의 자료 송부,0,,1
+<20261106085717.0299@hanbit-data.test>,2026-11-06 08:57:17,lee.jiwon@hanbit-data.test,choi.yuna@hanbit-data.test,자료 공유,0,,1
+<20261106090219.0241@hanbit-data.test>,2026-11-06 09:02:19,yoon.jiho@hanbit-data.test,choi.yuna@hanbit-data.test,회의 일정 안내,1,portal.hanbit-data.test,4
+<20261106090445.0305@koreait-solution.test>,2026-11-06 09:04:45,kim@koreait-solution.test,kang.seoyeon@hanbit-data.test,견적서 송부,0,,3
+<20261106090528.0276@data-weekly.test>,2026-11-06 09:05:28,news@data-weekly.test,park.sysadm@hanbit-data.test,데이터 정책 동향,1,data-weekly.test,20
+<20261106090854.0301@edu-center.test>,2026-11-06 09:08:54,sales@edu-center.test,shin.taeyang@hanbit-data.test,납품 일정 협의,0,,2
+<20261106090901.0303@hanbit-data.test>,2026-11-06 09:09:01,shin.taeyang@hanbit-data.test,yoo.hana@hanbit-data.test,예산 집행 협조 요청,0,,3
+<20261106091738.0288@hanbit-data.test>,2026-11-06 09:17:38,oh.jaewon@hanbit-data.test,shin.taeyang@hanbit-data.test,검토 부탁드립니다,0,,4
+<20261106092350.0270@hanbit-data.test>,2026-11-06 09:23:50,lim.dohyun@hanbit-data.test,park.sysadm@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,5
+<20261106093935.0268@hanbit-data.test>,2026-11-06 09:39:35,ahn.subin@hanbit-data.test,kwon.nari@hanbit-data.test,검토 부탁드립니다,0,,1
+<20261106094714.9001@hanbit-data-mail.test>,2026-11-06 09:47:14,helpdesk@hanbit-data-mail.test,jung.hoon@hanbit-data.test,[긴급] 계정 비밀번호 만료 안내,1,hanbit-data-mail.test,3
+<20261106094746.0258@hanbit-data.test>,2026-11-06 09:47:46,yoon.jiho@hanbit-data.test,kang.seoyeon@hanbit-data.test,검토 부탁드립니다,1,portal.hanbit-data.test,4
+<20261106095507.0297@hanbit-data.test>,2026-11-06 09:55:07,shin.taeyang@hanbit-data.test,oh.jaewon@hanbit-data.test,출장 결과 보고,0,,4
+<20261106100034.0255@hanbit-data.test>,2026-11-06 10:00:34,seo.yejin@hanbit-data.test,park.sysadm@hanbit-data.test,예산 집행 협조 요청,0,,1
+<20261106100714.0250@data-weekly.test>,2026-11-06 10:07:14,news@data-weekly.test,lee.jiwon@hanbit-data.test,이번 주 보안 소식,1,data-weekly.test,20
+<20261106100913.0266@hanbit-data.test>,2026-11-06 10:09:13,yoo.hana@hanbit-data.test,kim.minsu@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,4
+<20261106101117.0274@hanbit-data.test>,2026-11-06 10:11:17,jang.minji@hanbit-data.test,kim.minsu@hanbit-data.test,출장 결과 보고,0,,3
+<20261106101701.0243@hanbit-data.test>,2026-11-06 10:17:01,seo.yejin@hanbit-data.test,seo.yejin@hanbit-data.test,회의 일정 안내,0,,1
+<20261106103200.0300@hanbit-data.test>,2026-11-06 10:32:00,cho.hyunwoo@hanbit-data.test,ahn.subin@hanbit-data.test,예산 집행 협조 요청,0,,5
+<20261106103451.0306@hanbit-data.test>,2026-11-06 10:34:51,lim.dohyun@hanbit-data.test,seo.yejin@hanbit-data.test,출장 결과 보고,0,,5
+<20261106103523.0269@hanbit-data.test>,2026-11-06 10:35:23,choi.yuna@hanbit-data.test,lee.jiwon@hanbit-data.test,결재 요청드립니다,0,,4
+<20261106103909.0244@hanbit-data.test>,2026-11-06 10:39:09,yoon.jiho@hanbit-data.test,jeon.woojin@hanbit-data.test,결재 요청드립니다,0,,1
+<20261106103921.0271@hanbit-data.test>,2026-11-06 10:39:21,yoo.hana@hanbit-data.test,jung.hoon@hanbit-data.test,결재 요청드립니다,1,portal.hanbit-data.test,2
+<20261106103934.0304@hanbit-data.test>,2026-11-06 10:39:34,oh.jaewon@hanbit-data.test,kang.seoyeon@hanbit-data.test,결재 요청드립니다,0,,1
+<20261106105237.0285@hanbit-data.test>,2026-11-06 10:52:37,han.sora@hanbit-data.test,shin.taeyang@hanbit-data.test,결재 요청드립니다,1,portal.hanbit-data.test,1
+<20261106105732.0280@hanbit-data.test>,2026-11-06 10:57:32,song.minho@hanbit-data.test,yoon.jiho@hanbit-data.test,예산 집행 협조 요청,0,,4
+<20261106105853.0279@data-weekly.test>,2026-11-06 10:58:53,news@data-weekly.test,lim.dohyun@hanbit-data.test,세미나 초대,1,data-weekly.test,20
+<20261106110214.0282@hanbit-data.test>,2026-11-06 11:02:14,lee.jiwon@hanbit-data.test,lim.dohyun@hanbit-data.test,결재 요청드립니다,0,,3
+<20261106110339.0294@hanbit-data.test>,2026-11-06 11:03:39,oh.jaewon@hanbit-data.test,lee.jiwon@hanbit-data.test,검토 부탁드립니다,1,portal.hanbit-data.test,5
+<20261106111544.0278@hanbit-data.test>,2026-11-06 11:15:44,kang.seoyeon@hanbit-data.test,seo.yejin@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,4
+<20261106112343.0249@hanbit-data.test>,2026-11-06 11:23:43,choi.yuna@hanbit-data.test,choi.yuna@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,5
+<20261106115339.0260@gov-partner.test>,2026-11-06 11:53:39,lee@gov-partner.test,jung.hoon@hanbit-data.test,회의 자료 송부,0,,1
+<20261106115741.0277@hanbit-data.test>,2026-11-06 11:57:41,jang.minji@hanbit-data.test,kwon.nari@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,5
+<20261106121205.0256@hanbit-data.test>,2026-11-06 12:12:05,park.sysadm@hanbit-data.test,kim.minsu@hanbit-data.test,회의 일정 안내,0,,1
+<20261106121912.0293@gov-partner.test>,2026-11-06 12:19:12,lee@gov-partner.test,jeon.woojin@hanbit-data.test,납품 일정 협의,0,,2
+<20261106123627.0262@hanbit-data.test>,2026-11-06 12:36:27,kwon.nari@hanbit-data.test,yoo.hana@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,3
+<20261106124423.0286@edu-center.test>,2026-11-06 12:44:23,lee@edu-center.test,jung.hoon@hanbit-data.test,회의 자료 송부,0,,3
+<20261106124726.0248@koreait-solution.test>,2026-11-06 12:47:26,kim@koreait-solution.test,kwon.nari@hanbit-data.test,견적서 송부,0,,3
+<20261106142651.0247@newsletter-sec.test>,2026-11-06 14:26:51,news@newsletter-sec.test,seo.yejin@hanbit-data.test,이번 주 보안 소식,1,newsletter-sec.test,20
+<20261106142912.0275@hanbit-data.test>,2026-11-06 14:29:12,kwon.nari@hanbit-data.test,kang.seoyeon@hanbit-data.test,출장 결과 보고,0,,2
+<20261106143132.0253@koreait-solution.test>,2026-11-06 14:31:32,lee@koreait-solution.test,park.sysadm@hanbit-data.test,회의 자료 송부,0,,3
+<20261106143411.0298@hanbit-data.test>,2026-11-06 14:34:11,park.sysadm@hanbit-data.test,kim.minsu@hanbit-data.test,검토 부탁드립니다,0,,3
+<20261106144436.0302@edu-center.test>,2026-11-06 14:44:36,lee@edu-center.test,han.sora@hanbit-data.test,납품 일정 협의,0,,3
+<20261106144749.0267@koreait-solution.test>,2026-11-06 14:47:49,kim@koreait-solution.test,jeon.woojin@hanbit-data.test,납품 일정 협의,0,,1
+<20261106145845.0263@hanbit-data.test>,2026-11-06 14:58:45,kang.seoyeon@hanbit-data.test,jang.minji@hanbit-data.test,출장 결과 보고,0,,1
+<20261106151124.0254@edu-center.test>,2026-11-06 15:11:24,park@edu-center.test,seo.yejin@hanbit-data.test,견적서 송부,0,,2
+<20261106151819.0272@gov-partner.test>,2026-11-06 15:18:19,sales@gov-partner.test,park.sysadm@hanbit-data.test,견적서 송부,0,,2
+<20261106153257.0246@hanbit-data.test>,2026-11-06 15:32:57,song.minho@hanbit-data.test,ahn.subin@hanbit-data.test,결재 요청드립니다,1,portal.hanbit-data.test,1
+<20261106153649.0295@hanbit-data.test>,2026-11-06 15:36:49,song.minho@hanbit-data.test,ahn.subin@hanbit-data.test,주간 업무 보고,0,,3
+<20261106155501.0257@hanbit-data.test>,2026-11-06 15:55:01,oh.jaewon@hanbit-data.test,shin.taeyang@hanbit-data.test,주간 업무 보고,0,,3
+<20261106155522.0290@hanbit-data.test>,2026-11-06 15:55:22,shin.taeyang@hanbit-data.test,kim.minsu@hanbit-data.test,회의 일정 안내,1,portal.hanbit-data.test,3
+<20261106155524.0245@hanbit-data.test>,2026-11-06 15:55:24,oh.jaewon@hanbit-data.test,kim.minsu@hanbit-data.test,결재 요청드립니다,0,,4
+<20261106160123.0281@hanbit-data.test>,2026-11-06 16:01:23,jeon.woojin@hanbit-data.test,cho.hyunwoo@hanbit-data.test,출장 결과 보고,0,,1
+<20261106161139.0242@hanbit-data.test>,2026-11-06 16:11:39,song.minho@hanbit-data.test,lim.dohyun@hanbit-data.test,결재 요청드립니다,1,portal.hanbit-data.test,1
+<20261106180304.0296@koreait-solution.test>,2026-11-06 18:03:04,manager@koreait-solution.test,lee.jiwon@hanbit-data.test,교육 일정 안내,0,,1
+<20261106180325.0284@hanbit-data.test>,2026-11-06 18:03:25,han.sora@hanbit-data.test,yoon.jiho@hanbit-data.test,주간 업무 보고,1,portal.hanbit-data.test,5
+<20261106192702.0252@hanbit-data.test>,2026-11-06 19:27:02,cho.hyunwoo@hanbit-data.test,yoon.jiho@hanbit-data.test,예산 집행 협조 요청,0,,4
+<20261106202152.0291@hanbit-data.test>,2026-11-06 20:21:52,hwang.jun@hanbit-data.test,jeon.woojin@hanbit-data.test,주간 업무 보고,1,portal.hanbit-data.test,1
+<20261106202301.0264@koreait-solution.test>,2026-11-06 20:23:01,lee@koreait-solution.test,oh.jaewon@hanbit-data.test,교육 일정 안내,0,,3
+<20261106203208.0289@gov-partner.test>,2026-11-06 20:32:08,park@gov-partner.test,kang.seoyeon@hanbit-data.test,견적서 송부,0,,2
+<20261106211133.0261@data-weekly.test>,2026-11-06 21:11:33,news@data-weekly.test,jung.hoon@hanbit-data.test,세미나 초대,1,data-weekly.test,20
+<20261106213246.0265@edu-center.test>,2026-11-06 21:32:46,kim@edu-center.test,lee.jiwon@hanbit-data.test,견적서 송부,0,,1
+<20261107080946.0309@edu-center.test>,2026-11-07 08:09:46,park@edu-center.test,seo.yejin@hanbit-data.test,견적서 송부,0,,1
+<20261107095540.0307@hanbit-data.test>,2026-11-07 09:55:40,song.minho@hanbit-data.test,lee.jiwon@hanbit-data.test,예산 집행 협조 요청,1,portal.hanbit-data.test,3
+<20261107104148.0310@gov-partner.test>,2026-11-07 10:41:48,sales@gov-partner.test,jung.hoon@hanbit-data.test,회의 자료 송부,0,,2
+<20261107112856.0308@hanbit-data.test>,2026-11-07 11:28:56,kwon.nari@hanbit-data.test,oh.jaewon@hanbit-data.test,검토 부탁드립니다,0,,1
+<20261107130431.0311@koreait-solution.test>,2026-11-07 13:04:31,manager@koreait-solution.test,jung.hoon@hanbit-data.test,납품 일정 협의,0,,3
+<20261107150200.0312@hanbit-data.test>,2026-11-07 15:02:00,ahn.subin@hanbit-data.test,han.sora@hanbit-data.test,자료 공유,0,,5
+<20261107163728.0313@gov-partner.test>,2026-11-07 16:37:28,kim@gov-partner.test,song.minho@hanbit-data.test,견적서 송부,0,,1
+<20261108100756.0314@gov-partner.test>,2026-11-08 10:07:56,manager@gov-partner.test,kim.minsu@hanbit-data.test,회의 자료 송부,0,,1
+<20261108102846.0318@hanbit-data.test>,2026-11-08 10:28:46,hwang.jun@hanbit-data.test,park.sysadm@hanbit-data.test,결재 요청드립니다,0,,4
+<20261108142541.0317@edu-center.test>,2026-11-08 14:25:41,kim@edu-center.test,park.sysadm@hanbit-data.test,견적서 송부,0,,3
+<20261108160914.0315@hanbit-data.test>,2026-11-08 16:09:14,cho.hyunwoo@hanbit-data.test,seo.yejin@hanbit-data.test,결재 요청드립니다,1,portal.hanbit-data.test,3
+<20261108163627.0320@hanbit-data.test>,2026-11-08 16:36:27,kwon.nari@hanbit-data.test,han.sora@hanbit-data.test,예산 집행 협조 요청,0,,5
+<20261108164452.0316@gov-partner.test>,2026-11-08 16:44:52,lee@gov-partner.test,yoo.hana@hanbit-data.test,사업 협약 관련 문의,0,,3
+<20261108165354.0319@hanbit-data.test>,2026-11-08 16:53:54,jung.hoon@hanbit-data.test,oh.jaewon@hanbit-data.test,출장 결과 보고,1,portal.hanbit-data.test,1
